@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Communication Processes, Principles and Ethics Reviewer</title>
+<style>
+:root{--bg:#fafaf8;--fg:#1c1f26;--mut:#6b7280;--card:#fff;--line:#e5e7eb;--acc:#2f5bea;--accbg:#e8eefe;--ok:#15803d;--okbg:#dcfce7;--bad:#b91c1c;--badbg:#fee2e2;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14161b;--fg:#e8eaf0;--mut:#9aa1b0;--card:#1c1f27;--line:#2c303b;--acc:#7c9bff;--accbg:#232c4d;--ok:#4ade80;--okbg:#14301f;--bad:#f87171;--badbg:#3a1a1a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14161b;--fg:#e8eaf0;--mut:#9aa1b0;--card:#1c1f27;--line:#2c303b;--acc:#7c9bff;--accbg:#232c4d;--ok:#4ade80;--okbg:#14301f;--bad:#f87171;--badbg:#3a1a1a;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+.w{max-width:760px;margin:0 auto;padding:0 18px 60px}
+.bk{display:inline-flex;align-items:center;gap:6px;margin-top:18px;padding:8px 14px 8px 10px;border:1px solid var(--line);background:var(--card);border-radius:99px;color:var(--fg);text-decoration:none;font-weight:500;font-size:.95rem}
+.bk:hover{border-color:var(--acc);background:var(--accbg)}
+.bk svg{width:18px;height:18px}
+header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 0 8px}
+h1{font-size:clamp(1.4rem,5vw,2rem);margin:0;letter-spacing:-.02em}
+.sub{color:var(--mut);margin:2px 0 0}
+h2{font-size:1.3rem;margin:30px 0 8px}h3{font-size:1.02rem;margin:0 0 4px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,.bk:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.tg{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:6px 10px}
+nav{display:flex;gap:6px;overflow-x:auto;padding:12px 0;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;border-bottom:1px solid var(--line)}
+nav button{border:0;background:none;padding:8px 14px;border-radius:99px;white-space:nowrap;color:var(--mut)}
+nav button.on{background:var(--accbg);color:var(--acc);font-weight:600}
+section{display:none}section.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}
+.def{border-left:3px solid var(--acc);padding:2px 0 2px 14px;margin:12px 0}
+.sym{color:var(--acc);font-weight:700}
+ul,ol{margin:6px 0;padding-left:22px}li{margin:3px 0}
+table{border-collapse:collapse;margin:10px 0;width:100%}
+th,td{border:1px solid var(--line);padding:8px 12px;text-align:left;vertical-align:top}th{background:var(--accbg)}
+td:first-child{font-weight:600}
+.sc{overflow-x:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px}.grid .card{margin:0}
+.ex{display:flex;justify-content:space-between;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:10px 0;cursor:pointer}
+.ex:last-child{border:0}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:600}
+.btn.g{background:var(--card);color:var(--fg);border:1px solid var(--line)}
+.fc{min-height:190px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:1.15rem;padding:26px;width:100%;border:1px solid var(--line);background:var(--card);border-radius:16px}
+.fc.back{background:var(--accbg);border-color:var(--acc)}
+.row{display:flex;gap:10px;justify-content:center;align-items:center;margin:14px 0;flex-wrap:wrap}
+.hud{display:flex;justify-content:space-between;gap:8px;font-weight:600;margin:6px 0 10px}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin-bottom:10px}.bar i{display:block;height:100%;background:var(--acc);transition:width .25s linear}
+.opt{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px 14px;margin:8px 0}
+.opt:hover:not(:disabled){border-color:var(--acc)}.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}.opt.no{border-color:var(--bad);background:var(--badbg)}
+.big{font-size:2.6rem;font-weight:800;text-align:center;margin:6px 0}.c{text-align:center}
+.fb{margin:10px 0;padding:10px 14px;border-radius:12px;background:var(--accbg)}.ans{font-size:.9rem;margin-top:4px}
+.note{font-size:.9rem;color:var(--mut)}
+@media (max-width:520px){.w{padding:0 12px 48px}.card{padding:14px}.fc{font-size:1.05rem;padding:20px;min-height:160px}th,td{padding:6px 8px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="w">
+<!-- BACK BUTTON: change the href below to your main website or dashboard link -->
+<a class="bk" href="/reviewer/COMMUNICATION/selection.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>Back</a>
+<header><div><h1>Communication Processes, Principles and Ethics</h1><p class="sub">Unit 1 reviewer: learn, flip, quiz.</p></div><button class="tg" id="th" aria-label="Toggle theme">◐</button></header>
+<nav id="nav"><button data-t="ov" class="on">Topic 1</button><button data-t="ty">Topic 2</button><button data-t="pr">Topic 3</button><button data-t="cs">Topic 4</button><button data-t="et">Topic 5</button><button data-t="cards">Flashcards</button><button data-t="game">Quiz</button><button data-t="rp">REPORTS</button></nav>
+
+<section id="ov" class="on">
+<h2>Topic 1: The Communication Process</h2>
+<p class="note">Objectives: discuss the importance of communication in different situations, and share how communication helped resolve issues you have experienced.</p>
+<h3>Why communication matters</h3>
+<div class="def">Every time you talk, you present <b>yourself</b>, your <b>purpose</b>, your <b>ideas</b> and <b>information</b> to others. Effective communication is vital for success in school, community and work.</div>
+<p>Because people have different beliefs, values, attitudes and backgrounds, you need to understand communication processes, principles and ethics. The goal: become a fully developed, thoughtful and persuasive communicator.</p>
+<h2>Communication in our lives</h2>
+<div class="grid">
+<div class="card"><b class="sym">Academic</b><br>Skills in writing and speaking are tied to academic success, in English and in all other subject areas.</div>
+<div class="card"><b class="sym">Professional</b><br>Desired skills vary by career. Good communication builds harmonious relationships in the organization.</div>
+<div class="card"><b class="sym">Personal</b><br>Fluent speaking and efficient writing help a person achieve his or her aspirations.</div>
+<div class="card"><b class="sym">Civic</b><br>No one lives alone. Communicating ideas to people of different backgrounds lets you blend with the community.</div>
+</div>
+<h2>Try it: which context?</h2>
+<p class="note">Tap an item to see the answer.</p>
+<div class="card" id="pl"></div>
+</section>
+
+<section id="ty">
+<h2>Topic 2: Types of Communication</h2>
+<p class="note">Objectives: differentiate verbal from non-verbal communication, and explain how combining them makes communication more effective.</p>
+<h3>Verbal communication</h3>
+<div class="def">Transmitting messages using <b>word symbols</b> to represent ideas and objects. It comes in two forms: <b>oral</b> and <b>written</b>.</div>
+<ul><li>Includes face-to-face talk, phone calls, meetings, speeches, lectures and presentations.</li></ul>
+<div class="card"><h3>Factors that affect verbal communication</h3><ul><li>Tone of voice</li><li>Use of descriptive words</li><li>Emphasis on certain phrases</li><li>Volume of voice</li></ul></div>
+<h2>Non-verbal communication</h2>
+<div class="def">Sending messages using <b>signs, gestures, facial expressions</b> and means other than spoken and written language.</div>
+<div class="card"><h3>Two categories</h3><ol><li>Messages produced by the <b>body</b>.</li><li>Messages produced by the <b>broad setting</b>, such as time, space and silence.</li></ol></div>
+<h2>Functions of non-verbal communication</h2>
+<div class="sc"><table>
+<tr><th>Function</th><th>Example</th></tr>
+<tr><td>Repeat</td><td>Pointing at an object while saying it.</td></tr>
+<tr><td>Accent</td><td>Tone of voice shows the actual meaning of the words.</td></tr>
+<tr><td>Complement or contradict</td><td>A nod reinforces a positive message (Americans and Filipinos). A wink or frown may contradict it.</td></tr>
+<tr><td>Regulate</td><td>Hand gestures signal a person to speak or not.</td></tr>
+<tr><td>Substitute</td><td>A thumbs-up for approval, or a touch for comfort, when noise or interruption blocks words.</td></tr>
+</table></div>
+<div class="card"><h3>Remember</h3>Communication is a combination of verbal and non-verbal. Blending the two makes the message clearer.</div>
+</section>
+
+<section id="pr">
+<h2>Topic 3: The Elements and Process of Communication</h2>
+<p class="note">Objectives: identify the elements of communication, and explain the process of communication.</p>
+<h3>Elements of communication</h3>
+<div class="sc"><table>
+<tr><th>Element</th><th>Meaning</th></tr>
+<tr><td>Sender</td><td>Person, group or organization that starts the communication. Also called source, encoder, speaker or communicator.</td></tr>
+<tr><td>Message</td><td>What is transmitted: the idea, opinion, information, feeling or attitude of the sender.</td></tr>
+<tr><td>Channel</td><td>Pathway or medium the message travels through. May be oral, written or visual.</td></tr>
+<tr><td>Receiver</td><td>Person who receives, analyzes, understands and interprets the message. Also called decoder, reader or listener.</td></tr>
+<tr><td>Feedback</td><td>The receiver’s response, verbal and non-verbal, showing whether the message is understood.</td></tr>
+<tr><td>Noise</td><td>Distortion, barrier or obstacle in the communication process.</td></tr>
+<tr><td>Adjustment</td><td>Done when the message is distorted or not clearly understood by the receiver.</td></tr>
+<tr><td>Context</td><td>The situation of the communication: setting, social relations, scene (place, time, occasion) and culture.</td></tr>
+</table></div>
+<h2>Five steps of the process (Schreiner, 2018)</h2>
+<div class="card"><ol>
+<li><b>Creation.</b> The sender forms the communicative intent, decides what to say and picks a medium.</li>
+<li><b>Transmission.</b> The message is sent: meeting, phone call, memo or email.</li>
+<li><b>Reception.</b> The duty passes to the receiver, who reads or listens carefully.</li>
+<li><b>Translation.</b> The receiver turns the message into terms easy to understand, paraphrasing it mentally.</li>
+<li><b>Response.</b> Verbal and immediate if face-to-face, or written to expand on or acknowledge the message.</li>
+</ol></div>
+</section>
+
+<section id="cs">
+<h2>Topic 4: Communication Principles</h2>
+<p class="note">Objectives: explain the seven principles of communication, and point out how they can be achieved.</p>
+<h3>The Seven Cs of communication</h3>
+<p>Communication becomes more meaningful when it is:</p>
+<div class="grid">
+<div class="card"><b class="sym">Clarity</b><br>Clear thoughts; one focused idea the receiver can understand.</div>
+<div class="card"><b class="sym">Conciseness</b><br>Say it in as few words as needed, without losing meaning.</div>
+<div class="card"><b class="sym">Coherence</b><br>Ideas are logical and connected, so the message flows.</div>
+<div class="card"><b class="sym">Completeness</b><br>The receiver gets all the information needed.</div>
+<div class="card"><b class="sym">Concreteness</b><br>Specific, definite facts rather than vague statements.</div>
+<div class="card"><b class="sym">Correctness</b><br>Accurate facts, grammar and level of language.</div>
+<div class="card"><b class="sym">Courtesy</b><br>Respectful and considerate of the receiver.</div>
+</div>
+<p class="note">The seven names come from your module’s summary. The short meanings are the standard definitions, since the module’s diagram wasn’t included. Check them against your teacher’s version.</p>
+<div class="card"><h3>Activity from the module</h3>Read the editorial “Giving in to China” (philstar.com) and explain how each of the seven Cs is achieved in it.</div>
+</section>
+
+<section id="et">
+<h2>Topic 5: Ethics in Communication</h2>
+<p class="note">Objectives: tell what communication ethics is, explain how ethics in communication can be achieved, and enumerate ways of avoiding violations of ethics.</p>
+<h3>What is communication ethics?</h3>
+<div class="def">When we communicate, we choose words for the effect they have on our audiences, ourselves and society. Ethical communicators ask how harmful or helpful their words and ways are.</div>
+<h2>Six considerations (Johansen)</h2>
+<div class="card"><ol>
+<li><b>Respect their audience.</b> Communication is two-way; consider the audience’s ideas and feelings.</li>
+<li><b>Consider the consequences.</b> The aim is the common good; reduce or eliminate conflict.</li>
+<li><b>Respect the truth.</b> If we can’t trust the other party, we can’t judge how to respond, and communication becomes ineffective.</li>
+<li><b>Use information properly.</b> Give and get adequate, accurate information. Be informed before posing as an authority.</li>
+<li><b>Do not falsify information.</b> Making up information is worse than distorting it. It is a form of cheating.</li>
+<li><b>Respect others’ rights to information.</b> Stealing information is theft and makes others’ lives harder.</li>
+</ol></div>
+</section>
+
+<section id="cards">
+<h2>Flashcards</h2>
+<p class="sub">Tap the card to flip.</p>
+<div class="c sub" id="fcn"></div>
+<button class="fc" id="fc"></button>
+<div class="row"><button class="btn g" id="fp">Back</button><button class="btn g" id="fs">Shuffle</button><button class="btn" id="fn">Next</button></div>
+</section>
+
+<section id="rp">
+<h2>REPORTS</h2>
+<p class="note">Three report topics: barriers, models, and plagiarism. These go beyond the module text, so they follow standard communication textbooks. Compare with your group’s sources.</p>
+<div class="row" style="justify-content:flex-start"><button class="btn" id="rf">Report flashcards</button><button class="btn g" id="rq">Report quiz</button></div>
+
+<h2>Barriers to Communication</h2>
+<div class="def">A barrier is anything that blocks or distorts a message between sender and receiver. It is a form of <b>noise</b>.</div>
+<div class="sc"><table>
+<tr><th>Barrier</th><th>Meaning</th><th>Example</th></tr>
+<tr><td>Physical / environmental</td><td>Problems in the surroundings or the channel.</td><td>Loud noise, distance, poor signal, bad lighting.</td></tr>
+<tr><td>Semantic / language</td><td>Words are not understood or have different meanings.</td><td>Jargon, unfamiliar terms, ambiguous words, different languages.</td></tr>
+<tr><td>Psychological / emotional</td><td>The mental or emotional state of sender or receiver.</td><td>Stress, anger, fear, anxiety, lack of interest.</td></tr>
+<tr><td>Cultural</td><td>Differences in values, customs and norms.</td><td>A gesture that is polite in one culture but rude in another.</td></tr>
+<tr><td>Physiological</td><td>Physical conditions of the body.</td><td>Hearing or speech difficulty, illness, fatigue.</td></tr>
+<tr><td>Perceptual / attitudinal</td><td>Biases and fixed ideas about the other person or topic.</td><td>Stereotypes, prejudice, closed-mindedness.</td></tr>
+</table></div>
+<div class="card"><h3>Overcoming barriers</h3><ul><li>Use simple, clear language and avoid jargon.</li><li>Choose a quiet place and a suitable channel.</li><li>Listen actively and ask for feedback.</li><li>Be sensitive to cultural differences.</li><li>Stay calm and keep an open mind.</li></ul></div>
+
+<h2>Models of Communication</h2>
+<div class="def">A model is a simplified picture of how communication works. Models are grouped by how the message flows: <b>linear</b> (one-way), <b>interactive</b> (with feedback) and <b>transactional</b> (sending and receiving at the same time).</div>
+<div class="sc"><table>
+<tr><th>Model</th><th>Type</th><th>Key parts</th></tr>
+<tr><td>Aristotle’s model (4th century BCE)</td><td>Linear</td><td>Speaker, speech, occasion, audience, effect. Focuses on persuasive public speaking.</td></tr>
+<tr><td>Lasswell’s model (1948)</td><td>Linear</td><td>Who says what, in which channel, to whom, with what effect.</td></tr>
+<tr><td>Shannon-Weaver model (1948–49)</td><td>Linear</td><td>Sender (information source), transmitter (encoder), channel, noise, receiver (decoder), destination. Noise is added to explain distortion.</td></tr>
+<tr><td>Berlo’s SMCR model (1960)</td><td>Linear</td><td>Source, Message, Channel, Receiver. Considers communication skills, attitudes, knowledge and culture.</td></tr>
+<tr><td>Osgood-Schramm model (1954)</td><td>Interactive (circular)</td><td>Both parties encode, decode and interpret, so each acts as sender and receiver. Feedback is built in.</td></tr>
+<tr><td>Barnlund’s transactional model (1970)</td><td>Transactional</td><td>People send and receive at the same time, and meaning is created together, shaped by context and cues.</td></tr>
+</table></div>
+
+<h2>Ethics in Communication: Plagiarism</h2>
+<div class="def"><b>Plagiarism</b> is presenting another person’s words, ideas or work as your own without giving proper credit. It breaks the ethical rules to respect the truth, use information properly, and respect others’ rights to information.</div>
+<div class="sc"><table>
+<tr><th>Type</th><th>Meaning</th></tr>
+<tr><td>Direct (verbatim)</td><td>Copying a source word for word without quotation marks or credit.</td></tr>
+<tr><td>Paraphrasing</td><td>Changing a few words of a source, or rewording without citing it.</td></tr>
+<tr><td>Mosaic (patchwork)</td><td>Mixing phrases and ideas from several sources without credit.</td></tr>
+<tr><td>Self-plagiarism</td><td>Reusing your own earlier work without disclosing it.</td></tr>
+<tr><td>Accidental</td><td>Forgetting a citation or citing wrongly, with no intent to cheat. It is still plagiarism.</td></tr>
+<tr><td>Fabrication / falsification</td><td>Making up sources or data. This also violates the rule against falsifying information.</td></tr>
+</table></div>
+<div class="grid">
+<div class="card"><h3>How to avoid it</h3><ul><li>Cite every source you use.</li><li>Use quotation marks for exact words.</li><li>Paraphrase in your own words and still cite.</li><li>Keep a reference list.</li><li>Take notes that record where each idea came from.</li><li>Use a plagiarism checker before submitting.</li></ul></div>
+<div class="card"><h3>Consequences</h3><ul><li>Failing grade or academic sanctions.</li><li>Loss of credibility and trust.</li><li>Possible legal action for copyright violation, under the Intellectual Property Code of the Philippines (RA 8293).</li></ul></div>
+</div>
+</section>
+
+<section id="game"><h2>Quiz</h2><div id="gm"></div></section>
+</div>
+<script>
+const $=s=>document.querySelector(s),E=(t,h)=>{const e=document.createElement(t);e.innerHTML=h;return e};
+$("#th").onclick=()=>{const r=document.documentElement,d=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=d?"light":"dark"};
+function show(t){document.querySelectorAll("#nav button,section").forEach(x=>x.classList.remove("on"));document.querySelector(`#nav [data-t="${t}"]`).classList.add("on");$("#"+t).classList.add("on");scrollTo(0,0)}
+var isRep=false,baseQ;
+document.querySelectorAll("#nav button").forEach(b=>b.onclick=()=>{const t=b.dataset.t;if(isRep&&t==="cards"){isRep=false;deck=[...FC];fi=0;fb=false;sf()}if(isRep&&t==="game"){isRep=false;baseQ=Q;qStart(Q)}show(t)});
+[["A student writes well and speaks well in every subject","Academic"],["Good communication keeps harmony in the organization","Professional"],["Fluent talk and efficient writing help reach aspirations","Personal"],["Sharing ideas with people of different backgrounds in the community","Civic"]].forEach(([n,a])=>{const d=E("div",`<div><b>${n}</b><div class="ans" hidden>${a}</div></div><span class="sym">?</span>`);d.className="ex";d.onclick=()=>{const x=d.querySelector(".ans");x.hidden=!x.hidden};$("#pl").append(d)});
+const FC=[["Four contexts of communication","Academic, professional, personal, civic."],["Verbal communication","Messages using word symbols; oral and written."],["Factors that affect verbal communication","Tone of voice, descriptive words, emphasis on phrases, volume."],["Non-verbal communication","Messages sent through signs, gestures, facial expressions and means other than spoken or written language."],["Two categories of non-verbal messages","Produced by the body; produced by the broad setting (time, space, silence)."],["Five functions of non-verbal communication","Repeat, accent, complement or contradict, regulate, substitute."],["Sender","Initiates communication; also source, encoder, speaker, communicator."],["Message","What is transmitted: idea, opinion, information, feeling or attitude."],["Channel","Pathway or medium of the message: oral, written or visual."],["Receiver","Receives, analyzes and interprets the message; decoder, reader, listener."],["Feedback","Receiver’s verbal and non-verbal response showing whether the message is understood."],["Noise","Distortion, barrier or obstacle in the process."],["Adjustment","Done when the message is distorted or not clearly understood."],["Context","Situation of the communication: setting, social relations, scene, culture."],["Five steps of the communication process","Creation, transmission, reception, translation, response."],["Translation (step 4)","The receiver turns the message into terms easy to understand."],["The Seven Cs","Clarity, conciseness, coherence, completeness, concreteness, correctness, courtesy."],["Six considerations of ethical communication","Respect audience; consider consequences; respect truth; use information properly; don’t falsify; respect others’ right to information."],["Why is falsifying worse than distorting?","Falsifying means making up information, which is a form of cheating."],["Stealing information is…","Theft; it also prevents others from getting information."]];
+let fi=0,fb=false,deck=[...FC];const fc=$("#fc");
+function sf(){fc.textContent=deck[fi][fb?1:0];fc.classList.toggle("back",fb);$("#fcn").textContent=`Card ${fi+1} of ${deck.length}`}
+fc.onclick=()=>{fb=!fb;sf()};$("#fn").onclick=()=>{fi=(fi+1)%deck.length;fb=false;sf()};$("#fp").onclick=()=>{fi=(fi-1+deck.length)%deck.length;fb=false;sf()};$("#fs").onclick=()=>{deck.sort(()=>Math.random()-.5);fi=0;fb=false;sf()};sf();
+
+// Quiz. Each item: [question, [options], index of correct option, explanation]
+const Q=[
+["Which context links communication to success in writing and speaking across subjects?",["Academic","Professional","Personal","Civic"],0,"Academic: good writers and speakers do better in all areas of learning."],
+["Which context involves blending with people of different backgrounds in the community?",["Civic","Academic","Personal","Professional"],0,"Civic communication lets you blend with the community."],
+["Verbal communication comes in which two forms?",["Oral and written","Gestures and signs","Visual and audio","Formal and informal"],0,"Verbal communication uses word symbols, oral or written."],
+["Which is NOT a factor that affects verbal communication?",["Hand gestures","Tone of voice","Volume of voice","Emphasis on certain phrases"],0,"Gestures are non-verbal. The four verbal factors are tone, descriptive words, emphasis and volume."],
+["Time, space and silence belong to which category of non-verbal messages?",["Messages produced by the broad setting","Messages produced by the body","Written messages","Oral messages"],0,"The second category is the broad setting: time, space and silence."],
+["Pointing at an object while saying its name shows which function?",["Repeating","Substituting","Regulating","Contradicting"],0,"Non-verbal cues can repeat the verbal message."],
+["A thumbs-up used instead of words shows which function?",["Substituting","Repeating","Accenting","Regulating"],0,"It substitutes for the verbal message, especially when noise blocks it."],
+["A hand gesture signaling someone to speak or not is an example of…",["Regulating interactions","Accenting","Repeating","Substituting"],0,"Regulating controls the flow of interaction."],
+["Who initiates communication?",["Sender","Receiver","Channel","Context"],0,"The sender may be called the source, encoder, speaker or communicator."],
+["The pathway or medium a message travels through is the…",["Channel","Feedback","Noise","Context"],0,"A channel may be oral, written or visual."],
+["Another name for the receiver is…",["Decoder","Encoder","Source","Communicator"],0,"Receiver: decoder, reader or listener."],
+["The receiver’s response that shows whether the message was understood is…",["Feedback","Adjustment","Noise","Message"],0,"Feedback can be verbal and non-verbal."],
+["A distortion, barrier or obstacle in the process is called…",["Noise","Context","Adjustment","Channel"],0,"Noise interferes with the message."],
+["What is done when a message is distorted or not clearly understood?",["Adjustment","Creation","Transmission","Context"],0,"Adjustment corrects the misunderstanding."],
+["Culture, social relations and occasion are parts of…",["Context","Channel","Feedback","Message"],0,"Context includes setting, social relations, scene and culture."],
+["What is the first step in the communication process?",["Creation","Transmission","Reception","Response"],0,"Creation: the sender forms the intent and picks a medium."],
+["In which step does the receiver paraphrase the message in their head?",["Translation","Reception","Response","Transmission"],0,"Translation turns the message into terms easy to understand."],
+["Which is NOT one of the Seven Cs?",["Creativity","Clarity","Courtesy","Completeness"],0,"The Seven Cs: clarity, conciseness, coherence, completeness, concreteness, correctness, courtesy."],
+["Making up information when none can be found is…",["Falsifying information","Using information properly","Respecting the truth","Distorting information"],0,"Falsifying is worse than distortion and is a form of cheating."],
+["Which statement describes ethical communicators?",["They consider the consequences of what they say","They say anything to win","They hide information from others","They use unverified facts"],0,"The ultimate aim is the common good and reduced conflict."],
+["Stealing information is unethical because…",["It is theft and keeps others from getting information","It saves time","It is part of research","It shortens the message"],0,"It takes what doesn’t belong to us and makes others’ lives harder."],
+["Being informed on a topic before posing as an authority relates to…",["Using information properly","Respecting the audience","Falsifying information","Avoiding noise"],0,"Ethical communicators give and acquire adequate and accurate information."]
+];
+const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const G=$("#gm");let qz;
+function qStart(list){
+  qz={q:sh(list).map(([t,o,c,e])=>{const r=o[c],n=sh(o);return{t,o:n,c:n.indexOf(r),e,src:[t,o,c,e]}}),i:0,ok:0,miss:[]};
+  qShow();
+}
+function qShow(){
+  const q=qz.q[qz.i],n=qz.q.length;
+  G.innerHTML=`<div class="hud"><span>Question ${qz.i+1} of ${n}</span><span id="qs">Score ${qz.ok}</span></div><div class="bar"><i style="width:${qz.i/n*100}%"></i></div><div class="card"><b id="qt"></b></div><div id="oc"></div><div id="fb"></div><div class="row"><button class="btn" id="nx" hidden></button></div>`;
+  $("#qt").textContent=q.t;
+  q.o.forEach((x,k)=>{const b=document.createElement("button");b.className="opt";b.textContent=x;b.onclick=()=>qAns(k);$("#oc").append(b)});
+  $("#nx").textContent=qz.i===n-1?"See results":"Next";
+  $("#nx").onclick=()=>{if(qz.i===n-1)qEnd();else{qz.i++;qShow();scrollTo(0,0)}};
+}
+function qAns(k){
+  const q=qz.q[qz.i];if(q.done)return;q.done=true;
+  const ok=k===q.c;
+  document.querySelectorAll("#oc .opt").forEach((b,i)=>{b.disabled=true;if(i===q.c)b.classList.add("ok");else if(i===k)b.classList.add("no")});
+  if(ok)qz.ok++;else qz.miss.push(q);
+  $("#qs").textContent="Score "+qz.ok;
+  $("#fb").innerHTML=`<div class="fb"><b>${ok?"Correct.":"Not quite."}</b> ${q.e}</div>`;
+  $("#nx").hidden=false;
+}
+function qEnd(){
+  const n=qz.q.length,p=Math.round(qz.ok/n*100),m=qz.miss;
+  G.innerHTML=`<div class="card c"><div class="big">${qz.ok} / ${n}</div><p>${p}%</p><div class="row"><button class="btn" id="qa">Retake quiz</button>${m.length?'<button class="btn g" id="qm">Retry missed</button>':''}</div></div>`+(m.length?`<h3 style="margin:18px 0 6px">Review your misses</h3>`+m.map(q=>`<div class="card"><b>${q.t}</b><div class="ans">Answer: <b>${q.o[q.c]}</b></div><div class="ans">${q.e}</div></div>`).join(""):`<div class="fb c">Perfect score. Nothing to review.</div>`);
+  $("#qa").onclick=()=>qStart(baseQ);
+  if(m.length)$("#qm").onclick=()=>qStart(m.map(q=>q.src));
+  scrollTo(0,0);
+}
+baseQ=Q;qStart(Q);
+
+const RFC=[["What is a barrier to communication?","Anything that blocks or distorts the message between sender and receiver; a form of noise."],["Physical barrier","Problems in the environment or channel, such as loud noise, distance or poor signal."],["Semantic barrier","Words are not understood or mean different things: jargon, ambiguity, different languages."],["Psychological barrier","Mental or emotional state, such as stress, anger, fear or lack of interest."],["Cultural barrier","Differences in values, customs and norms, such as gestures with different meanings."],["Physiological barrier","Bodily conditions such as hearing or speech difficulty, illness or fatigue."],["Perceptual (attitudinal) barrier","Biases, stereotypes and closed-mindedness toward the other person or topic."],["Ways to overcome barriers","Simple language, suitable place and channel, active listening, asking for feedback, cultural sensitivity, open mind."],["Three kinds of communication models","Linear (one-way), interactive (with feedback), transactional (simultaneous sending and receiving)."],["Aristotle’s model","Linear; speaker, speech, occasion, audience, effect; about persuasive public speaking."],["Lasswell’s model (1948)","Who says what, in which channel, to whom, with what effect."],["Shannon-Weaver model","Linear model (1948–49): source, transmitter, channel, noise, receiver, destination. Added the idea of noise."],["Berlo’s SMCR model (1960)","Source, Message, Channel, Receiver."],["Osgood-Schramm model (1954)","Circular and interactive; both parties encode, decode and interpret, and each is sender and receiver."],["Barnlund’s transactional model (1970)","People send and receive at the same time and create meaning together."],["What is plagiarism?","Presenting another person’s words, ideas or work as your own without proper credit."],["Direct plagiarism","Copying word for word without quotation marks or credit."],["Mosaic plagiarism","Mixing phrases and ideas from several sources without credit."],["Self-plagiarism","Reusing your own earlier work without disclosing it."],["Is accidental plagiarism still plagiarism?","Yes. Forgetting or mis-citing a source is still plagiarism even without intent."],["How to avoid plagiarism","Cite sources, use quotation marks for exact words, paraphrase properly, keep a reference list, check before submitting."],["Philippine law on copyright","The Intellectual Property Code of the Philippines (RA 8293)."]];
+const RQ=[["Anything that blocks or distorts a message is called a…",["Barrier","Channel","Feedback","Context"],0,"Barriers are forms of noise in communication."],["Jargon and ambiguous words are examples of which barrier?",["Semantic","Physical","Physiological","Cultural"],0,"Semantic barriers come from language and word meaning."],["Loud noise and poor signal are which barrier?",["Physical","Psychological","Perceptual","Semantic"],0,"Physical (environmental) barriers involve the surroundings or the channel."],["Stress, anger and fear are examples of which barrier?",["Psychological","Physical","Cultural","Semantic"],0,"Psychological barriers come from emotional or mental state."],["Stereotypes and prejudice belong to which barrier?",["Perceptual (attitudinal)","Physiological","Physical","Semantic"],0,"They are biases that shape how we receive messages."],["Which helps overcome communication barriers?",["Active listening and asking for feedback","Using more jargon","Speaking louder only","Avoiding feedback"],0,"Listening and feedback help detect and correct misunderstanding."],["Which model includes the elements speaker, speech, occasion, audience and effect?",["Aristotle’s model","Shannon-Weaver","Berlo’s SMCR","Barnlund’s"],0,"Aristotle’s model focuses on persuasive public speaking."],["Which model introduced the idea of noise as a source of distortion?",["Shannon-Weaver model","Aristotle’s model","Lasswell’s model","Barnlund’s model"],0,"Shannon and Weaver added noise to the linear model."],["“Who says what, in which channel, to whom, with what effect” is from…",["Lasswell","Berlo","Schramm","Barnlund"],0,"Lasswell’s 1948 model."],["What does SMCR stand for?",["Source, Message, Channel, Receiver","Sender, Meaning, Context, Response","Speaker, Message, Channel, Reply","Source, Medium, Code, Receiver"],0,"Berlo’s 1960 model."],["Which model shows both parties as sender and receiver, with feedback in a circle?",["Osgood-Schramm","Aristotle","Lasswell","Shannon-Weaver"],0,"The Osgood-Schramm model is circular and interactive."],["In which model do people send and receive messages at the same time?",["Transactional","Linear","Aristotle’s","Lasswell’s"],0,"Transactional models, such as Barnlund’s, treat communication as simultaneous."],["Plagiarism is best defined as…",["Using someone else’s work as your own without credit","Citing every source","Paraphrasing with a citation","Quoting with credit"],0,"The key issue is missing credit."],["Copying a source word for word without quotation marks is…",["Direct plagiarism","Mosaic plagiarism","Self-plagiarism","Proper quoting"],0,"Direct (verbatim) plagiarism."],["Reusing your own earlier paper without telling anyone is…",["Self-plagiarism","Accidental plagiarism","Mosaic plagiarism","Allowed"],0,"Undisclosed reuse of your own work counts."],["Which is a way to avoid plagiarism?",["Cite sources and use quotation marks for exact words","Change a few words only","Copy from several sites","Skip the reference list"],0,"Always give credit and mark exact words."],["Which Philippine law covers copyright?",["RA 8293","RA 1425","RA 10173","RA 7877"],0,"RA 8293 is the Intellectual Property Code of the Philippines."]];
+$("#rf").onclick=()=>{isRep=true;deck=[...RFC];fi=0;fb=false;sf();show("cards")};
+$("#rq").onclick=()=>{isRep=true;baseQ=RQ;qStart(RQ);show("game")};
+</script>
+</body>
+</html>
